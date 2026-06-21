@@ -1,0 +1,519 @@
+[
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "GetValues",
+    "RelativePath": "api/Values",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "AddRole",
+    "RelativePath": "api/Values",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "roleName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "roleDesc",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "UpdateRole",
+    "RelativePath": "api/Values",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "roleId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "roleName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "roleDesc",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "DeleteRole",
+    "RelativePath": "api/Values",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "roleId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "GetDoctor",
+    "RelativePath": "api/Values/doctor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "AddDoctor",
+    "RelativePath": "api/Values/doctor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "doctorName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorMobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorpass",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctoradd",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "UpdateDoctor",
+    "RelativePath": "api/Values/doctor",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "doctorId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorMobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctorpass",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "doctoradd",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "DeleteDoctor",
+    "RelativePath": "api/Values/doctor",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "doctorId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "GetHospital",
+    "RelativePath": "api/Values/hospital",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "AddHospital",
+    "RelativePath": "api/Values/hospital",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hospitaltype",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitaldesc",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitaldocid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitalplace",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "UpdateHospital",
+    "RelativePath": "api/Values/hospital",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hospitalId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitaltype",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitaldesc",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitaldocid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitalplace",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "DeleteHospital",
+    "RelativePath": "api/Values/hospital",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hospitalId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "Login",
+    "RelativePath": "api/Values/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "GetPatient",
+    "RelativePath": "api/Values/patient",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "AddPatient",
+    "RelativePath": "api/Values/patient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "patientname",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientemail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientmobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientaddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "UpdatePatient",
+    "RelativePath": "api/Values/patient",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "patientId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientname",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientemail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientmobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "patientaddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "DeletePatient",
+    "RelativePath": "api/Values/patient",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "patientId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "Getuser",
+    "RelativePath": "api/Values/user",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "AddUser",
+    "RelativePath": "api/Values/user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "usermobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userRole",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "UpdateUser",
+    "RelativePath": "api/Values/user",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "usermobile",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userRole",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.ValuesController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/Values/user",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication23.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[WebApplication23.WeatherForecast, WebApplication23, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
